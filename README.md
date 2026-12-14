@@ -9,6 +9,8 @@ resources.
 Co‑author of *Testing Business Ideas* and creator of the **Precoil EMT
 System**.
 
+Version 2.2.0
+
 ⭐ If this skill is useful, please star the repo so others can find it.
 
 ---
@@ -62,6 +64,11 @@ The skill runs a guided sequence:
 2.  **Map** -- identifies the highest‑risk assumptions to test\
 3.  **Test** -- generates an experiment brief to reduce uncertainty
 
+Extract reads Business Model Canvases, Value Proposition Canvases,
+one‑pagers, decks, reports, and roadmaps against your stated idea and
+traces each assumption to its source. Map accepts your assumption map as
+an image or as text.
+
 Output typically includes:
 
 -   a structured assumption map\
@@ -98,34 +105,40 @@ Adobe · Toyota · HP · DuPont and more...
 
 ---
 
-## What it does not include
+## The private edition
 
-The **Precoil Experiment Library** is not included in this skill.
+This free skill uses general experiment types. The private **Precoil
+EMT Claude Skill** adds:
 
-The library contains **50+ experiment designs mapped to assumption
-types** and helps teams choose the fastest experiment to produce
-evidence.
+-   the **Precoil Experimentation Library** of **50+ experiments**, with
+    each design selected for the assumption being tested
+-   blending your team's own assumptions with extracted ones
+-   Blind Spots
+-   edits by row ID
+-   a Results Read that turns your results into an Experiment Report
 
-Explore the library:\
-https://www.precoil.com/library
+It is delivered through a guided **EMT Activation** with your team on a
+live initiative:\
+https://www.precoil.com/emt-claude
 
 ---
 
 ## How to install
 
-1. Download `testing-business-ideas-with-claude.zip`
-2. Open [Claude.ai](https://claude.ai) and go to **Settings → Capabilities**
-3. Ensure **Code execution and file creation** is enabled
-4. Go to **Customize → Skills**
-5. Click **"+"** → **"Upload a skill"** and upload the ZIP file
+If you installed an earlier version of this skill, delete it first in Claude under Customize > Skills, then upload the new zip. Both versions are named precoil-emt.
 
-> Requires a free, Pro, Max, Team, or Enterprise Claude account.
+1. Download `testing-business-ideas-with-claude.zip`
+2. In [Claude](https://claude.ai), open **Settings → Capabilities** and make sure **Code execution and file creation** is on
+3. Go to [claude.ai/customize](https://claude.ai/customize)
+4. Under **Skills**, click **"+"**, then **"+ Create skill"**, then **"Upload a skill"**, and upload the ZIP file. If your sidebar shows **Plugins** instead of Customize, click **"Add"**, then **"Upload plugin"**, and upload the same ZIP file.
+
+> Works on any Claude plan: Free, Pro, Max, Ultra, Team, or Enterprise.
 
 ---
 
 ## How to use
 
-Once installed, start a new conversation and prompt:
+Start a new conversation and type `/precoil-emt` followed by your idea. You can also prompt:
 
 ```
 Run EMT on this idea:
@@ -155,7 +168,7 @@ The full `SKILL.md` is readable above. It contains all instructions Claude follo
 
 ## License
 
-This skill is released under the MIT license. The Precoil Experiment Library is a separate licensed asset and is not included here.
+This skill is released under the MIT license. The Precoil Experimentation Library is a separate licensed asset and is not included here.
 
 ---
 
@@ -163,4 +176,4 @@ This skill is released under the MIT license. The Precoil Experiment Library is 
 
 Precoil helps organizations derisk major initiatives through structured business experimentation. The EMT system has been facilitated over 1,000 times across enterprise teams including Adobe, Toyota, HP, and DuPont.
 
-[Precoil.com](https://www.precoil.com) · [Experiment Library](https://www.precoil.com/library)
+[Precoil.com](https://www.precoil.com) · [EMT Claude Skill](https://www.precoil.com/emt-claude)
